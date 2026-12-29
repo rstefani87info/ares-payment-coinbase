@@ -1,0 +1,5 @@
+{
+  "index": {
+    "coinbaseDatasourceConstructor": "Crea una nuova istanza del Datasource Coinbase."
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "index": {
+    "coinbaseDatasourceConstructor": "Creates a new Coinbase Datasource instance."
+  }
+}
